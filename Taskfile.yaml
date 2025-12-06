@@ -1,0 +1,5 @@
+version: '3'
+tasks:
+  default: task --list-all
+  deploy:app: docker compose up app --build -d
+  deploy:otel-collector: docker compose up otel-collector -d
