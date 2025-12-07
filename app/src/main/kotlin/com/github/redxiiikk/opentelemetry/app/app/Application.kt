@@ -26,7 +26,9 @@ class HelloController {
 
         LOGGER.info("Received request for /hello endpoint")
         LOGGER.info("password=123456")
-        LOGGER.info("apiKey=this is a api key")
+        LOGGER.info("apiKey=this-is-a-api-key")
+        LOGGER.info("creditCardNumber=1234567890123456")
+        LOGGER.info("Email: test@test.com")
 
         return "Hello, OpenTelemetry!"
     }

@@ -22,6 +22,8 @@ processors:
         statements:
           - replace_pattern(body, "password=\\S+", "password=REDACTED")
           - replace_pattern(body, "apiKey=\\S+", "apiKey=REDACTED")
+          - replace_pattern(body, "\\b([a-zA-Z0-9._%+-]+)@([a-zA-Z0-9.-]+\\.[a-zA-Z]{2,})", "REDACTED@REDACTED")
+          - replace_pattern(body, "\\bcreditCardNumber\\b\\s*[=:]\\s*\\d+", "creditCardNumber=REDACTED")
 
 exporters:
   elasticsearch:
